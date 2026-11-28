@@ -14,7 +14,7 @@ assets/docs/             the full report (.docx)
 
 ## Before publishing
 
-- **Contact**: replace the `[à compléter]` placeholders in the `#contact` section of `index.html` (search for `TODO`). The English version shows `[to be completed]` until you do.
+- **Contact**: details come from https://www.mhnm.ma/contact/ (no phone number is published there).
 - Check the photos: they come from the report, and one shows a child at the spring. Make sure you have consent to publish them.
 
 ## Publish on GitHub Pages
